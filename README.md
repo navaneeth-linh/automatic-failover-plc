@@ -2,15 +2,6 @@
 
 PLC Ladder Logic program for an **Automatic Pump Failover System** — simulated and tested in **CODESYS V3.5 SP22 Patch 2**. When the primary pump (Pump 1) trips on overload, the system automatically switches to the secondary pump (Pump 2) without any manual intervention, ensuring continuous operation.
 
----
-
-## 📸 Screenshots
-
-| Ladder Logic (PLC_PRG) | CODESYS Visualization (HMI) |
-|---|---|
-| ![Ladder](images/ladder_logic.png) | ![Visualization](images/visualization.png) |
-
----
 
 ## ⚙️ System Overview
 
